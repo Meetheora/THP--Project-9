@@ -1,0 +1,15 @@
+<html>
+  <head>
+    <title>Page du potin</title>
+  </head>
+  <body>
+    <h1>PAGE POTIN</h1>
+
+    <p>Voici la page du potin n°<%= @id %></p>
+
+    <p>Son auteur : <%= @gossip.author %></p>
+    <p>Le contenu du potin : <%= @gossip.content %></p>
+    <a href="/gossips/<%= @id %>/edit/">Éditer ce potin</a>
+    <a href="/">Retour à la liste des potins</a>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <title>Éditer le potin</title>
+  </head>
+  <body>
+    <h1>Éditer le potin n°<%= @id %></h1>
+
+    <form action="/gossips/<%= @id %>/edit/" method="POST">
+      <p>
+        Auteur :
+        <input type="text" name="gossip_author" value="<%= @gossip.author %>">
+      </p>
+
+      <p>
+        Contenu :
+        <input type="text" name="gossip_content" value="<%= @gossip.content %>">
+      </p>
+
+      <input type="submit" value="Mettre à jour">
+    </form>
+
+    <a href="/">Retour</a>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <title>The Gossip Project</title>
+  </head>
+  <body>
+    <h1>Bienvenue sur The Gossip Project</h1>
+
+    <a href="/gossips/new/">Créer un nouveau potin</a>
+
+    <% gossips.each_with_index do |gossip, index| %>
+      <p>
+        <strong><%= gossip.author %></strong><br/>
+        <%= gossip.content %><br/>
+
+        <!-- Lien vers la page show -->
+        <a href="/gossips/<%= index + 1 %>">Voir ce potin</a>
+      </p>
+    <% end %>
+
+  </body>
+</html>
